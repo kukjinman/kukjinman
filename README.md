@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/kukjin-chung-banner.jpg" width="100%" alt="Kukjin Chung">
+  <img src="./assets/codesign-profile-banner.jpg" width="100%" alt="Kukjin Chung with the CODESIGN monogram">
 </p>
 
 <h2 align="center">Indie game developer · CODESIGN</h2>
